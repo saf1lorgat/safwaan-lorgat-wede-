@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenRoots | Contact</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #2c3e2f; background: #fef9e6; }
+        header { background: #2c5e2e; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+        .logo p { font-size: 0.9rem; opacity: 0.9; }
+        nav ul { list-style: none; display: flex; gap: 1.5rem; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 0.5rem 0; }
+        nav a:hover { border-bottom: 2px solid #f4c542; }
+        main { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .page-header { text-align: center; margin-bottom: 2rem; color: #2c5e2e; }
+        .contact-grid { display: flex; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem; }
+        .contact-details, .contact-map { flex: 1; background: white; padding: 1rem; border-radius: 12px; }
+        .contact-map iframe { width: 100%; margin-bottom: 1rem; border-radius: 8px; }
+        .contact-form { background: white; padding: 1.5rem; border-radius: 12px; margin-top: 1rem; }
+        .contact-form input, .contact-form textarea { width: 100%; margin: 0.5rem 0; padding: 0.5rem; border: 1px solid #ccc; border-radius: 6px; }
+        .contact-form button { background: #2c5e2e; color: white; padding: 0.5rem 1.5rem; border: none; border-radius: 30px; cursor: pointer; }
+        footer { background: #2c5e2e; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; }
+            nav ul { flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🌱 GreenRoots</h1>
+            <p>Community Garden</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="enquiry.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Contact Us</h2>
+        </section>
+        <section class="contact-grid">
+            <div class="contact-details">
+                <h3>Main Garden</h3>
+                <p>123 Hope Street, Sunnyside<br>Johannesburg, 2001</p>
+                <p>📞 +27 11 123 4567<br>✉️ hello@greenroots.org.za</p>
+                <h3>Satellite Garden (West)</h3>
+                <p>45 Acacia Road, Westbury<br>Johannesburg, 2092</p>
+                <p>📞 +27 11 765 4321</p>
+                <h3>Office Hours</h3>
+                <p>Mon-Fri: 9am – 4pm<br>Sat: 10am – 2pm</p>
+            </div>
+            <div class="contact-map">
+                <h3>Main Garden Location</h3>
+                <iframe src="https://maps.google.com/maps?q=Johannesburg&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen></iframe>
+                <h3>West Satellite Location</h3>
+                <iframe src="https://maps.google.com/maps?q=Soweto&t=&z=12&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen></iframe>
+            </div>
+        </section>
+        <section class="contact-form">
+            <h3>Send us a message</h3>
+            <form action="#" method="post">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea rows="4" placeholder="Your message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreenRoots Community Garden. Growing together.</p>
+    </footer>
+
+</body>
+</html>

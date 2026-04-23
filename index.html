@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenRoots | Home</title>
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e2f;
+            background: #fef9e6;
+        }
+
+        /* ---------- HEADER & NAVIGATION ---------- */
+        header {
+            background: #2c5e2e;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 0;
+        }
+
+        nav a:hover {
+            border-bottom: 2px solid #f4c542;
+        }
+
+        /* ---------- MAIN CONTENT ---------- */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* ---------- HERO SECTION ---------- */
+        .hero {
+            background: linear-gradient(rgba(44, 94, 46, 0.7), rgba(44, 94, 46, 0.7)), url('https://placehold.co/1600x600?text=GreenRoots+Garden');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            margin: 0.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #f4c542;
+            color: #2c5e2e;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn-primary:hover, .btn-secondary:hover {
+            opacity: 0.9;
+        }
+
+        /* ---------- FEATURES SECTION (HOMEPAGE) ---------- */
+        .features {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .feature {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            flex: 1 1 250px;
+            text-align: center;
+            padding-bottom: 1rem;
+        }
+
+        .feature img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .feature h3 {
+            margin: 1rem 0 0.5rem;
+        }
+
+        .feature p {
+            padding: 0 1rem 1rem;
+        }
+
+        /* ---------- PAGE HEADER ---------- */
+        .page-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #2c5e2e;
+        }
+
+        /* ---------- ABOUT PAGE ---------- */
+        .about-content {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 2;
+        }
+
+        .about-text h3 {
+            margin-top: 1rem;
+            color: #2c5e2e;
+        }
+
+        .about-text ul {
+            margin-left: 1.5rem;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* ---------- SERVICES PAGE ---------- */
+        .services-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1rem;
+            flex: 1 1 250px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .service-card h3 {
+            margin: 0.5rem 0;
+        }
+
+        /* ---------- ENQUIRY FORM PAGE ---------- */
+        .enquiry-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .enquiry-form form {
+            flex: 2;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+        }
+
+        .enquiry-form label {
+            display: block;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        .enquiry-form input,
+        .enquiry-form select,
+        .enquiry-form textarea {
+            width: 100%;
+            padding: 0.5rem;
+            margin-top: 0.3rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .enquiry-side {
+            flex: 1;
+            background: #e0f0e0;
+            padding: 1.5rem;
+            border-radius: 12px;
+        }
+
+        .enquiry-side ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        /* ---------- CONTACT PAGE ---------- */
+        .contact-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .contact-details,
+        .contact-map {
+            flex: 1;
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            margin: 0.5rem 0;
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .contact-form button {
+            background: #2c5e2e;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background: #2c5e2e;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: #f4c542;
+            text-decoration: none;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                margin-top: 1rem;
+            }
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="logo">
+            <h1>🌱 GreenRoots</h1>
+            <p>Community Garden</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="enquiry.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Cultivating Community, One Seed at a Time</h2>
+                <p>Join us to grow fresh food, green spaces, and lasting friendships.</p>
+                <a href="enquiry.html" class="btn btn-primary">Volunteer Today</a>
+                <a href="#" class="btn btn-secondary">Donate</a>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="features">
+            <div class="feature">
+                <img src="images/produce.jpg" alt="Harvest">
+                <h3>Fresh Produce</h3>
+                <p>We grow organic vegetables shared with local food banks.</p>
+            </div>
+            <div class="feature">
+                <img width="200" src="images/WS.jpg" alt="Workshop">
+                <h3>Free Workshops</h3>
+                <p>Learn composting, planting, and sustainable living.</p>
+            </div>
+            <div class="feature">
+                <img src="images/chil.jpg" alt="Kids">
+                <h3>Children's Program</h3>
+                <p>Outdoor education for local schools.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreenRoots Community Garden. Growing together.</p>
+        <p><a href="contact.html">Contact us</a> | Follow us on social media</p>
+    </footer>
+
+</body>
+</html>
